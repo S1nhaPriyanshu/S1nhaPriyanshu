@@ -62,6 +62,6 @@
   <!-- Motto -->
   <text x="600" y="214" text-anchor="middle" fill="#cbbda0"
         font-family="Georgia, 'Times New Roman', serif" font-size="16" font-style="italic" letter-spacing="0.8">
-    &ldquo;Ex Machina, Scientia — Making Frontier AI Run Privately on Real Hardware&rdquo;
+    &#x201C;Ex Machina, Scientia — Making Frontier AI Run Privately on Real Hardware&#x201D;
   </text>
 </svg>

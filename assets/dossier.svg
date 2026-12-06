@@ -5,23 +5,23 @@
   <rect x="14" y="14" width="312" height="142" rx="3" fill="#2a211a" stroke="#c5a059" stroke-width="1.5" />
   <text x="34" y="44" fill="#ffb347" font-family="'Courier New', monospace" font-size="12" font-weight="700" letter-spacing="1.5">I. LOCAL LLM SYSTEMS</text>
   <line x1="34" y1="54" x2="306" y2="54" stroke="#8c6d32" stroke-width="1" />
-  <text x="34" y="80" fill="#e9dfc7" font-family="Georgia, serif" font-size="16" font-weight="700">Hybrid MoE Offloading</text>
+  <text x="34" y="80" fill="#e9dfc7" font-family="Georgia, serif" font-size="16" font-weight="700">MoE Offloading &amp; Solvers</text>
   <text x="34" y="106" fill="#cbbda0" font-family="'Courier New', monospace" font-size="12.5">CUDA · llama.cpp · -ncmoe</text>
-  <text x="34" y="128" fill="#cbbda0" font-family="'Courier New', monospace" font-size="12.5">Binary GGUF · MCP Servers</text>
+  <text x="34" y="128" fill="#cbbda0" font-family="'Courier New', monospace" font-size="12.5">HTTP-Range GGUF · MCP</text>
 
   <!-- Pillar 2 -->
   <rect x="344" y="14" width="312" height="142" rx="3" fill="#2a211a" stroke="#c5a059" stroke-width="1.5" />
   <text x="364" y="44" fill="#ffb347" font-family="'Courier New', monospace" font-size="12" font-weight="700" letter-spacing="1.5">II. APPLIED ML &amp; VISION</text>
   <line x1="364" y1="54" x2="636" y2="54" stroke="#8c6d32" stroke-width="1" />
   <text x="364" y="80" fill="#e9dfc7" font-family="Georgia, serif" font-size="16" font-weight="700">Explainable NLP &amp; OCR</text>
-  <text x="364" y="106" fill="#cbbda0" font-family="'Courier New', monospace" font-size="12.5">LIME · Scikit-Learn · NLP</text>
-  <text x="364" y="128" fill="#cbbda0" font-family="'Courier New', monospace" font-size="12.5">Tesseract WASM · OpenCV/CV</text>
+  <text x="364" y="106" fill="#cbbda0" font-family="'Courier New', monospace" font-size="12.5">TF-IDF · LinearSVC · LIME</text>
+  <text x="364" y="128" fill="#cbbda0" font-family="'Courier New', monospace" font-size="12.5">Tesseract WASM · CV Filters</text>
 
   <!-- Pillar 3 -->
   <rect x="674" y="14" width="312" height="142" rx="3" fill="#2a211a" stroke="#c5a059" stroke-width="1.5" />
-  <text x="694" y="44" fill="#ffb347" font-family="'Courier New', monospace" font-size="12" font-weight="700" letter-spacing="1.5">III. HEALTHCARE &amp; EDGE</text>
+  <text x="694" y="44" fill="#ffb347" font-family="'Courier New', monospace" font-size="12" font-weight="700" letter-spacing="1.5">III. SYSTEMS &amp; EDGE</text>
   <line x1="694" y1="54" x2="966" y2="54" stroke="#8c6d32" stroke-width="1" />
-  <text x="694" y="80" fill="#e9dfc7" font-family="Georgia, serif" font-size="16" font-weight="700">Private Clinical Tools</text>
-  <text x="694" y="106" fill="#cbbda0" font-family="'Courier New', monospace" font-size="12.5">MedGemma 2 · 127.0.0.1</text>
-  <text x="694" y="128" fill="#cbbda0" font-family="'Courier New', monospace" font-size="12.5">Android · IoT · Zero-Cloud</text>
+  <text x="694" y="80" fill="#e9dfc7" font-family="Georgia, serif" font-size="16" font-weight="700">Local-First Craft</text>
+  <text x="694" y="106" fill="#cbbda0" font-family="'Courier New', monospace" font-size="12.5">127.0.0.1 · SSRF Guards</text>
+  <text x="694" y="128" fill="#cbbda0" font-family="'Courier New', monospace" font-size="12.5">Android · IoT · FastAPI</text>
 </svg>
