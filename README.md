@@ -32,10 +32,10 @@
 ### 2. [`mgmoe`](https://github.com/S1nhaPriyanshu/mgmoe) — *Flagship · Medical LLM Systems &amp; 8 GB VRAM Runtime*
 [![CI](https://github.com/S1nhaPriyanshu/mgmoe/actions/workflows/ci.yml/badge.svg)](https://github.com/S1nhaPriyanshu/mgmoe/actions/workflows/ci.yml)
 
-**Local-first MedGemma 2 (E4B &amp; 26B MoE) hybrid VRAM/RAM launcher, binary GGUF inspector, MCP server &amp; *Lamplit Terminal* GUI for 8 GB consumer GPUs.**
-- **Hybrid MoE Offloading:** Fits E4B wholly in 8 GB VRAM and splits 26B MoE (`UD-Q3_K_XL` / `UD-Q4_K_XL`) across GPU VRAM and host RAM via `-ncmoe` with `--no-mmproj-offload` for vision.
-- **Measured Fast Binary GGUF Parser:** Custom `struct` reader skips 262k-token Gemma 4 vocab arrays in **`116.4 ms`** (`82.9×` faster than `GGUFReader`, zero `mmap` leaks).
-- **Systems Guardrails:** `/proc/<pid>/stat` `majflt/s` SSD-thrash detection, Intel P-core `taskset` pinning, `127.0.0.1` OpenAI proxy, Antigravity MCP server, and Svelte 5 + GSAP UI (**22/22** pytest + Svelte build CI green).
+**Local-first MedGemma 2 (E4B &amp; 26B MoE) hybrid VRAM/RAM launcher, binary GGUF inspector, Clinical Studio, MCP server &amp; *Lamplit Terminal* GUI for 8 GB consumer GPUs.**
+- **Hybrid MoE Offloading &amp; Fast GGUF Parser:** Splits 26B MoE across 8 GB VRAM and host RAM via `-ncmoe` (`--no-mmproj-offload` for vision) and parses 262k-vocab GGUF headers in **`116.4 ms`** (`82.9×` faster than `GGUFReader`).
+- **Local-First Clinical Studio:** Built-in DICOM viewer (HU presets, PHI metadata scrubber, anatomy bounding boxes), FHIR R4 / HL7 v2 parser, deterministic HIPAA Safe Harbor PHI redactor, 8 deterministic clinical calculators, E4B 16 kHz WAV dictation prep, and 6 clinical templates.
+- **Systems Guardrails:** `/proc/<pid>/stat` `majflt/s` SSD-thrash detection, Intel P-core `taskset` pinning, `127.0.0.1` OpenAI proxy, 11-tool Antigravity MCP server, and Svelte 5 + GSAP UI (**29/29** pytest + Svelte build CI green).
 
 ---
 
